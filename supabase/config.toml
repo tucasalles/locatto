@@ -1,0 +1,2 @@
+# Substitua pelo project ref do projeto Supabase Locatto após `supabase link`
+project_id = "locatto"

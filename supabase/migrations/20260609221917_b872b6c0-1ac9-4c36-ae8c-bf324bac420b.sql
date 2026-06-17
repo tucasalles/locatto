@@ -1,0 +1,1 @@
+UPDATE public.app_config SET app_name = 'Barb Zap';
