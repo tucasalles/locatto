@@ -40,6 +40,6 @@ dist-ssr
 supabase/.temp/
 
 # Large source assets kept at repo root (optional copies in src/assets)
-logo_locatto.png
-marca_locatto.png
-logo_barbzap.png
+/logo_locatto.png
+/marca_locatto.png
+/logo_barbzap.png
